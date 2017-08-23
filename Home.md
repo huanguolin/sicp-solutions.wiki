@@ -1,6 +1,6 @@
-# sicp-solutions
+# SICP
 
-> 这里简单记录重要知识点
+> 重要知识点罗列
 
 ## chapter 1
 1. 正则序(normal order)与应用序(applicative order)
